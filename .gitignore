@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# 재배포 불가 자료 (각자 받아서 data/ 에 둠, 커밋 금지)
+data/VIXCLS.csv
+data/gold_monthend_investing.csv
+data/b0_daily_panel_2020-2026.csv
+data/wgc_central_bank_annual_tonnes.csv
